@@ -72,7 +72,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: conn3xorg/setup-conn3x@3fc9717403d592c12dfa0219fbe6477687ebe3a3 # v1.0.0
+      - uses: conn3xorg/setup-conn3x@956c4a7da8fd2325394bab9be8851f754248cd80 # v1.1.0
         with:
           version: ${{ inputs.version }}
       - id: plan
@@ -154,7 +154,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: conn3xorg/setup-conn3x@3fc9717403d592c12dfa0219fbe6477687ebe3a3 # v1.0.0
+      - uses: conn3xorg/setup-conn3x@956c4a7da8fd2325394bab9be8851f754248cd80 # v1.1.0
         with:
           version: ${{ inputs.version }}
       - id: apply
